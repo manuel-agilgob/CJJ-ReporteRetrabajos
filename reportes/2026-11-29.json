@@ -5,7 +5,7 @@
     "etiquetaPeriodo": "2026-11-29 → 2026-12-05",
     "periodoInicio": "2026-11-29",
     "periodoFin": "2026-12-05",
-    "generado": "2026-11-30T19:12",
+    "generado": "2026-12-02T19:04",
     "responsable": "Ingeniería — Lead de entrega",
     "fuente": "Jira (proyectos CJJ y CJJ-ExpedienteElectronico-2025) — consulta directa, clasificación por el agente",
     "version": "v1.4"
@@ -82,21 +82,37 @@
       {
         "fecha": "2026-11-30",
         "valores": {
-          "LEAD-REV": 13,
           "DOR": 2,
-          "AI": 7,
           "DEV": 5,
+          "AI": 7,
+          "LEAD-REV": 19,
           "QA": 8,
           "RET": 2
         }
       },
       {
         "fecha": "2026-12-01",
-        "valores": {}
+        "valores": {
+          "DEV": 4,
+          "AI": 4,
+          "LEAD-REV": 5,
+          "QA": 4,
+          "MERGE": 5,
+          "DEVELOP": 2,
+          "RET": 4
+        }
       },
       {
         "fecha": "2026-12-02",
-        "valores": {}
+        "valores": {
+          "DOR": 3,
+          "DEV": 7,
+          "AI": 6,
+          "LEAD-REV": 5,
+          "QA": 5,
+          "SAND": 2,
+          "RET": 3
+        }
       },
       {
         "fecha": "2026-12-03",
@@ -112,22 +128,22 @@
       }
     ],
     "tablero": {
-      "fecha": "2026-11-30T19:12",
+      "fecha": "2026-12-02T19:04",
       "estados": [
         {
           "estado": "Listo para tomar",
           "etapa": "DOR",
-          "n": 112
+          "n": 108
         },
         {
           "estado": "Desarrollo",
           "etapa": "DEV",
-          "n": 15
+          "n": 19
         },
         {
           "estado": "Revisión asistida",
           "etapa": "AI",
-          "n": 69
+          "n": 67
         },
         {
           "estado": "Revisión de lead",
@@ -137,7 +153,7 @@
         {
           "estado": "Pruebas",
           "etapa": "QA",
-          "n": 10
+          "n": 12
         },
         {
           "estado": "Integración",
@@ -147,7 +163,7 @@
         {
           "estado": "Sandbox",
           "etapa": "SAND",
-          "n": 19
+          "n": 21
         },
         {
           "estado": "Retrabajo",
@@ -162,11 +178,22 @@
         "n": 94
       },
       "cierre": {
-        "fecha": "2026-11-30T19:12",
+        "fecha": "2026-12-02T19:04",
         "n": 97
       }
     },
-    "fusionadas": []
+    "fusionadas": [
+      {
+        "clave": "CJJ-809",
+        "fecha": "2026-12-01",
+        "repositorio": "nilo-expediente-core"
+      },
+      {
+        "clave": "CJJ-864",
+        "fecha": "2026-12-01",
+        "repositorio": "nilo-expediente-core"
+      }
+    ]
   },
   "categorias": [
     "El funcionamiento es incorrecto",
@@ -183,7 +210,7 @@
     "Malas prácticas de programación",
     "Fallan o faltan pruebas"
   ],
-  "etapaPorDefecto": "AI",
+  "etapaPorDefecto": "LEAD-REV",
   "etapas": [
     {
       "key": "DOR",
@@ -228,7 +255,7 @@
       "sub": "Revisión asistida",
       "counts": [
         0,
-        1,
+        2,
         0,
         0,
         0,
@@ -246,10 +273,11 @@
       "key": "LEAD-REV",
       "sub": "Revisión de lead",
       "counts": [
-        0,
-        0,
         1,
         0,
+        2,
+        0,
+        2,
         0,
         0,
         0,
@@ -257,8 +285,7 @@
         0,
         0,
         0,
-        0,
-        0
+        1
       ]
     },
     {
@@ -285,7 +312,7 @@
       "sub": "Integración",
       "counts": [
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -369,7 +396,7 @@
     {
       "nombre": "Manny",
       "rol": "Revisor",
-      "tarjetas": 0,
+      "tarjetas": 4,
       "matriz": {
         "DOR": [
           0,
@@ -593,7 +620,7 @@
     {
       "nombre": "Rafael",
       "rol": "Tech lead",
-      "tarjetas": 0,
+      "tarjetas": 3,
       "matriz": {
         "DOR": [
           0,
@@ -645,6 +672,7 @@
           0,
           0,
           0,
+          1,
           0,
           0,
           0,
@@ -652,8 +680,7 @@
           0,
           0,
           0,
-          0,
-          0
+          1
         ],
         "QA": [
           0,
@@ -705,7 +732,7 @@
     {
       "nombre": "Samuel",
       "rol": "Desarrollador",
-      "tarjetas": 4,
+      "tarjetas": 11,
       "matriz": {
         "DOR": [
           0,
@@ -784,7 +811,7 @@
         ],
         "MERGE": [
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -817,7 +844,7 @@
     {
       "nombre": "Sebastián",
       "rol": "Desarrollador",
-      "tarjetas": 2,
+      "tarjetas": 5,
       "matriz": {
         "DOR": [
           0,
@@ -851,7 +878,7 @@
         ],
         "AI": [
           0,
-          1,
+          2,
           0,
           0,
           0,
@@ -1041,7 +1068,7 @@
     {
       "nombre": "Adrián",
       "rol": "Desarrollador",
-      "tarjetas": 4,
+      "tarjetas": 7,
       "matriz": {
         "DOR": [
           0,
@@ -1089,7 +1116,7 @@
           0
         ],
         "LEAD-REV": [
-          0,
+          1,
           0,
           0,
           0,
@@ -1265,7 +1292,7 @@
     {
       "nombre": "Karla",
       "rol": "Scrum Master",
-      "tarjetas": 0,
+      "tarjetas": 1,
       "matriz": {
         "DOR": [
           0,
@@ -1489,7 +1516,7 @@
     {
       "nombre": "Juan José",
       "rol": "Tech lead",
-      "tarjetas": 1,
+      "tarjetas": 7,
       "matriz": {
         "DOR": [
           0,
@@ -1539,9 +1566,9 @@
         "LEAD-REV": [
           0,
           0,
+          2,
+          0,
           1,
-          0,
-          0,
           0,
           0,
           0,
@@ -1601,7 +1628,7 @@
     {
       "nombre": "Luis Fernando",
       "rol": "Desarrollador",
-      "tarjetas": 7,
+      "tarjetas": 17,
       "matriz": {
         "DOR": [
           0,
@@ -1714,6 +1741,46 @@
   "colaboradoresNota": "Se contabiliza al responsable de la tarjeta en el momento del retrabajo. Una tarjeta con varios retornos aporta un caso por cada transición a Retrabajo.",
   "actividades": [
     {
+      "clave": "CJJ-183",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-04-08T20:17",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-11-30T19:57"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-30T19:57",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-203",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-04-08T20:18",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-11-30T17:09"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-30T17:09",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
       "clave": "CJJ-205",
       "titulo": "n/d",
       "responsable": "Luis Fernando",
@@ -1748,26 +1815,6 @@
         {
           "etapa": "LEAD-REV",
           "inicio": "2026-11-30T12:53",
-          "fin": "2026-12-06T00:00"
-        }
-      ],
-      "retrabajos": []
-    },
-    {
-      "clave": "CJJ-203",
-      "titulo": "n/d",
-      "responsable": "Luis Fernando",
-      "creada": "2026-04-08T20:18",
-      "estado": "LEAD-REV",
-      "tramos": [
-        {
-          "etapa": "DOR",
-          "inicio": "2026-11-29T00:00",
-          "fin": "2026-11-30T17:09"
-        },
-        {
-          "etapa": "LEAD-REV",
-          "inicio": "2026-11-30T17:09",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -1814,7 +1861,7 @@
       "retrabajos": []
     },
     {
-      "clave": "CJJ-336",
+      "clave": "CJJ-308",
       "titulo": "n/d",
       "responsable": "Luis Fernando",
       "creada": "2026-05-27T09:21",
@@ -1823,11 +1870,31 @@
         {
           "etapa": "DOR",
           "inicio": "2026-11-29T00:00",
-          "fin": "2026-11-30T18:52"
+          "fin": "2026-11-30T17:08"
         },
         {
           "etapa": "LEAD-REV",
-          "inicio": "2026-11-30T18:52",
+          "inicio": "2026-11-30T17:08",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-315",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-05-27T09:21",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-11-30T20:13"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-30T20:13",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -1854,7 +1921,7 @@
       "retrabajos": []
     },
     {
-      "clave": "CJJ-308",
+      "clave": "CJJ-336",
       "titulo": "n/d",
       "responsable": "Luis Fernando",
       "creada": "2026-05-27T09:21",
@@ -1863,11 +1930,71 @@
         {
           "etapa": "DOR",
           "inicio": "2026-11-29T00:00",
-          "fin": "2026-11-30T17:08"
+          "fin": "2026-11-30T18:52"
         },
         {
           "etapa": "LEAD-REV",
-          "inicio": "2026-11-30T17:08",
+          "inicio": "2026-11-30T18:52",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-349",
+      "titulo": "n/d",
+      "responsable": "Karla",
+      "creada": "2026-06-05T12:10",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-11-30T20:01"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-30T20:01",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-421",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-06-30T11:26",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-11-30T19:21"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-30T19:21",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-422",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-06-30T11:26",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-11-30T19:27"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-30T19:27",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -1888,6 +2015,232 @@
         {
           "etapa": "DOR",
           "inicio": "2026-11-30T18:48",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-488",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-07-29T10:57",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-01T16:12"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-01T16:12",
+          "fin": "2026-12-01T16:16"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-01T16:16",
+          "fin": "2026-12-01T17:32"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-01T17:32",
+          "fin": "2026-12-01T17:48"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-01T17:48",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": [
+        {
+          "fecha": "2026-12-01T16:12",
+          "desde": "LEAD-REV",
+          "categoria": "Regresión detectada en otra funcionalidad",
+          "comentario": "38410",
+          "resumen": "El cambio en la búsqueda por partes rompió la búsqueda por número o carpeta: los expedientes sin partes registradas dejan de encontrarse; se pidió corregir el filtro y agregar una prueba."
+        }
+      ]
+    },
+    {
+      "clave": "CJJ-621",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-08-12T15:08",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "AI",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-01T11:31"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-01T11:31",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-668",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-08-31T13:26",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-01T14:19"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-01T14:19",
+          "fin": "2026-12-02T18:15"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-02T18:15",
+          "fin": "2026-12-02T18:32"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-02T18:32",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": [
+        {
+          "fecha": "2026-12-01T14:19",
+          "desde": "LEAD-REV",
+          "categoria": "El funcionamiento es incorrecto",
+          "comentario": "38407",
+          "resumen": "Una condición de consulta mal agrupada permite marcar como leída una notificación pendiente distinta del ciudadano, lo que afecta la fecha de lectura; se pidió corregirla y agregar una prueba."
+        }
+      ]
+    },
+    {
+      "clave": "CJJ-670",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-08-31T13:26",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "AI",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-01T12:34"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-01T12:34",
+          "fin": "2026-12-01T15:42"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-01T15:42",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-688",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-09-02T14:20",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-11-30T19:38"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-30T19:38",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-696",
+      "titulo": "n/d",
+      "responsable": "Manny",
+      "creada": "2026-09-09T17:07",
+      "estado": "DEV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-02T14:23"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-02T14:23",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-698",
+      "titulo": "n/d",
+      "responsable": "Manny",
+      "creada": "2026-09-09T17:07",
+      "estado": "DEV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-02T14:23"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-02T14:23",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-701",
+      "titulo": "n/d",
+      "responsable": "Manny",
+      "creada": "2026-09-09T17:07",
+      "estado": "DEV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-02T14:23"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-02T14:23",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-702",
+      "titulo": "n/d",
+      "responsable": "Manny",
+      "creada": "2026-09-09T17:08",
+      "estado": "DEV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-02T14:23"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-02T14:23",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -1923,6 +2276,11 @@
         {
           "etapa": "AI",
           "inicio": "2026-11-30T14:25",
+          "fin": "2026-11-30T14:27"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-11-30T14:27",
           "fin": "2026-11-30T14:36"
         },
         {
@@ -1953,10 +2311,83 @@
       "titulo": "n/d",
       "responsable": "Samuel",
       "creada": "2026-11-13T11:22",
+      "estado": "SAND",
+      "tramos": [
+        {
+          "etapa": "QA",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-01T12:18"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-01T12:18",
+          "fin": "2026-12-02T17:36"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-02T17:36",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-810",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-11-13T13:43",
       "estado": "QA",
       "tramos": [
         {
           "etapa": "QA",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-01T12:18"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-01T12:18",
+          "fin": "2026-12-01T12:32"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-01T12:32",
+          "fin": "2026-12-01T13:50"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-01T13:50",
+          "fin": "2026-12-01T14:04"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-01T14:04",
+          "fin": "2026-12-01T17:08"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-01T17:08",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": [
+        {
+          "fecha": "2026-12-01T12:32",
+          "desde": "MERGE",
+          "categoria": "No cubre todos los escenarios o escenarios borde",
+          "comentario": "38402",
+          "resumen": "Al intentar la integración automática, la revisión detectó que un proceso de generación de reportes aún usa la forma de almacenamiento anterior, por lo que persiste el riesgo de sobrescritura que la tarjeta debía eliminar."
+        }
+      ]
+    },
+    {
+      "clave": "CJJ-813",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-11-13T23:50",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
           "inicio": "2026-11-29T00:00",
           "fin": "2026-12-06T00:00"
         }
@@ -1964,11 +2395,54 @@
       "retrabajos": []
     },
     {
+      "clave": "CJJ-833",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-11-17T18:14",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-02T10:09"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-02T10:09",
+          "fin": "2026-12-02T10:27"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-02T10:27",
+          "fin": "2026-12-02T10:33"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-02T10:33",
+          "fin": "2026-12-02T11:12"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-02T11:12",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": [
+        {
+          "fecha": "2026-12-02T10:09",
+          "desde": "LEAD-REV",
+          "categoria": "El codigo produce un error (crash) en runtime o compilacion",
+          "comentario": "38419",
+          "resumen": "En el módulo de ciudadano la configuración del pie de página se guarda en un formato inválido y la siguiente carga de la página falla al leerla."
+        }
+      ]
+    },
+    {
       "clave": "CJJ-835",
       "titulo": "n/d",
       "responsable": "Luis Fernando",
       "creada": "2026-11-18T18:06",
-      "estado": "RET",
+      "estado": "LEAD-REV",
       "tramos": [
         {
           "etapa": "LEAD-REV",
@@ -1978,6 +2452,21 @@
         {
           "etapa": "RET",
           "inicio": "2026-11-30T18:20",
+          "fin": "2026-12-01T14:37"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-01T14:37",
+          "fin": "2026-12-02T16:28"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-02T16:28",
+          "fin": "2026-12-02T17:02"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-02T17:02",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -1992,15 +2481,133 @@
       ]
     },
     {
+      "clave": "CJJ-841",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-11-20T10:19",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-848",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-11-20T10:19",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-862",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-11-20T19:48",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-01T17:15"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-01T17:15",
+          "fin": "2026-12-01T17:48"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-01T17:48",
+          "fin": "2026-12-01T18:06"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-01T18:06",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": [
+        {
+          "fecha": "2026-12-01T17:15",
+          "desde": "LEAD-REV",
+          "categoria": "Fallan o faltan pruebas",
+          "comentario": "38412",
+          "resumen": "Se pidió reestructurar varias pruebas automatizadas nuevas para que declaren sus datos de entrada en la sección de preparación, conforme al estándar del equipo."
+        }
+      ]
+    },
+    {
       "clave": "CJJ-864",
       "titulo": "n/d",
       "responsable": "Sebastián",
       "creada": "2026-11-23T17:57",
-      "estado": "QA",
+      "estado": "SAND",
       "tramos": [
         {
           "etapa": "QA",
           "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-01T12:20"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-01T12:20",
+          "fin": "2026-12-02T17:36"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-02T17:36",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-865",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-11-23T20:26",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-02T17:11"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-02T17:11",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-866",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-11-24T15:19",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-02T12:33"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-02T12:33",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -2011,7 +2618,7 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-11-25T13:48",
-      "estado": "LEAD-REV",
+      "estado": "RET",
       "tramos": [
         {
           "etapa": "DOR",
@@ -2026,17 +2633,30 @@
         {
           "etapa": "LEAD-REV",
           "inicio": "2026-11-30T17:47",
+          "fin": "2026-12-02T16:04"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-02T16:04",
           "fin": "2026-12-06T00:00"
         }
       ],
-      "retrabajos": []
+      "retrabajos": [
+        {
+          "fecha": "2026-12-02T16:04",
+          "desde": "LEAD-REV",
+          "categoria": "El codigo produce un error (crash) en runtime o compilacion",
+          "comentario": "38428",
+          "resumen": "Una ruta pública responde con error interno del servidor cuando recibe parámetros no numéricos; se pidió restringir esos parámetros y ajustar la estructura de algunas pruebas."
+        }
+      ]
     },
     {
       "clave": "CJJ-870",
       "titulo": "n/d",
       "responsable": "Sebastián",
       "creada": "2026-11-25T17:11",
-      "estado": "LEAD-REV",
+      "estado": "QA",
       "tramos": [
         {
           "etapa": "DOR",
@@ -2071,6 +2691,11 @@
         {
           "etapa": "LEAD-REV",
           "inicio": "2026-11-30T17:04",
+          "fin": "2026-12-01T15:29"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-01T15:29",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -2089,7 +2714,7 @@
       "titulo": "n/d",
       "responsable": "Samuel",
       "creada": "2026-11-26T09:47",
-      "estado": "LEAD-REV",
+      "estado": "QA",
       "tramos": [
         {
           "etapa": "DOR",
@@ -2109,10 +2734,93 @@
         {
           "etapa": "LEAD-REV",
           "inicio": "2026-11-30T18:00",
+          "fin": "2026-12-02T11:13"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-02T11:13",
           "fin": "2026-12-06T00:00"
         }
       ],
       "retrabajos": []
+    },
+    {
+      "clave": "CJJ-875",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-11-26T16:58",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-02T16:21"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-02T16:21",
+          "fin": "2026-12-02T16:36"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-02T16:36",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-876",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-11-27T18:47",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-02T13:22"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-02T13:22",
+          "fin": "2026-12-02T16:45"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-02T16:45",
+          "fin": "2026-12-02T17:38"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-02T17:38",
+          "fin": "2026-12-02T17:39"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-02T17:39",
+          "fin": "2026-12-02T17:41"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-02T17:41",
+          "fin": "2026-12-02T18:15"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-02T18:15",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": [
+        {
+          "fecha": "2026-12-02T17:38",
+          "desde": "AI",
+          "categoria": "No cubre todos los escenarios o escenarios borde",
+          "comentario": "38436",
+          "resumen": "La revisión automática detectó que los pendientes del acuerdo se identifican solo por número, por lo que una promoción y una contestación con el mismo número no pueden distinguirse ni seleccionarse por separado."
+        }
+      ]
     }
   ]
 }
