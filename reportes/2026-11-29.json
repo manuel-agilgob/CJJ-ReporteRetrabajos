@@ -5,7 +5,7 @@
     "etiquetaPeriodo": "2026-11-29 → 2026-12-05",
     "periodoInicio": "2026-11-29",
     "periodoFin": "2026-12-05",
-    "generado": "2026-12-03T19:06",
+    "generado": "2026-12-04T19:06",
     "responsable": "Ingeniería — Lead de entrega",
     "fuente": "Jira (proyectos CJJ y CJJ-ExpedienteElectronico-2025) — consulta directa, clasificación por el agente",
     "version": "v1.4"
@@ -118,15 +118,23 @@
         "fecha": "2026-12-03",
         "valores": {
           "DEV": 2,
-          "AI": 4,
-          "LEAD-REV": 10,
+          "AI": 6,
+          "LEAD-REV": 11,
           "QA": 17,
-          "RET": 2
+          "RET": 3
         }
       },
       {
         "fecha": "2026-12-04",
-        "valores": {}
+        "valores": {
+          "DOR": 1,
+          "AI": 7,
+          "LEAD-REV": 6,
+          "QA": 16,
+          "MERGE": 6,
+          "DEVELOP": 3,
+          "RET": 3
+        }
       },
       {
         "fecha": "2026-12-05",
@@ -134,12 +142,12 @@
       }
     ],
     "tablero": {
-      "fecha": "2026-12-03T19:06",
+      "fecha": "2026-12-04T19:06",
       "estados": [
         {
           "estado": "Listo para tomar",
           "etapa": "DOR",
-          "n": 108
+          "n": 109
         },
         {
           "estado": "Desarrollo",
@@ -154,17 +162,17 @@
         {
           "estado": "Revisión de lead",
           "etapa": "LEAD-REV",
-          "n": 68
+          "n": 71
         },
         {
           "estado": "Pruebas",
           "etapa": "QA",
-          "n": 13
+          "n": 10
         },
         {
           "estado": "Integración",
           "etapa": "MERGE",
-          "n": 0
+          "n": 3
         },
         {
           "estado": "Sandbox",
@@ -174,7 +182,7 @@
         {
           "estado": "Retrabajo",
           "etapa": "RET",
-          "n": 9
+          "n": 6
         }
       ]
     },
@@ -184,8 +192,8 @@
         "n": 94
       },
       "cierre": {
-        "fecha": "2026-12-03T19:06",
-        "n": 99
+        "fecha": "2026-12-04T19:00",
+        "n": 97
       }
     },
     "fusionadas": [
@@ -198,6 +206,21 @@
         "clave": "CJJ-864",
         "fecha": "2026-12-01",
         "repositorio": "nilo-expediente-core"
+      },
+      {
+        "clave": "CJJ-645",
+        "fecha": "2026-12-04",
+        "repositorio": "nilo-expediente-core"
+      },
+      {
+        "clave": "CJJ-667",
+        "fecha": "2026-12-04",
+        "repositorio": "nilo-expediente-funcionario"
+      },
+      {
+        "clave": "CJJ-669",
+        "fecha": "2026-12-04",
+        "repositorio": "nilo-expediente-ciudadano"
       }
     ]
   },
@@ -216,7 +239,7 @@
     "Malas prácticas de programación",
     "Fallan o faltan pruebas"
   ],
-  "etapaPorDefecto": "LEAD-REV",
+  "etapaPorDefecto": "AI",
   "etapas": [
     {
       "key": "DOR",
@@ -260,18 +283,18 @@
       "key": "AI",
       "sub": "Revisión asistida",
       "counts": [
+        2,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
-        3,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0
       ]
     },
@@ -299,7 +322,7 @@
       "sub": "Pruebas",
       "counts": [
         0,
-        2,
+        3,
         0,
         0,
         0,
@@ -435,8 +458,8 @@
           0
         ],
         "AI": [
-          1,
-          1,
+          2,
+          2,
           0,
           0,
           0,
@@ -738,7 +761,7 @@
     {
       "nombre": "Samuel",
       "rol": "Desarrollador",
-      "tarjetas": 15,
+      "tarjetas": 17,
       "matriz": {
         "DOR": [
           0,
@@ -1074,7 +1097,7 @@
     {
       "nombre": "Adrián",
       "rol": "Desarrollador",
-      "tarjetas": 9,
+      "tarjetas": 10,
       "matriz": {
         "DOR": [
           0,
@@ -1118,7 +1141,7 @@
           0,
           0,
           0,
-          0,
+          1,
           0
         ],
         "LEAD-REV": [
@@ -1138,7 +1161,7 @@
         ],
         "QA": [
           0,
-          1,
+          2,
           0,
           0,
           0,
@@ -2194,11 +2217,16 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-08-19T17:39",
-      "estado": "QA",
+      "estado": "MERGE",
       "tramos": [
         {
           "etapa": "QA",
           "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-04T09:01"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-04T09:01",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -2229,7 +2257,7 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-08-31T13:26",
-      "estado": "QA",
+      "estado": "MERGE",
       "tramos": [
         {
           "etapa": "LEAD-REV",
@@ -2239,6 +2267,11 @@
         {
           "etapa": "QA",
           "inicio": "2026-12-03T12:06",
+          "fin": "2026-12-04T15:55"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-04T15:55",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -2249,7 +2282,7 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-08-31T13:26",
-      "estado": "RET",
+      "estado": "LEAD-REV",
       "tramos": [
         {
           "etapa": "LEAD-REV",
@@ -2279,6 +2312,16 @@
         {
           "etapa": "RET",
           "inicio": "2026-12-03T12:11",
+          "fin": "2026-12-04T13:43"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-04T13:43",
+          "fin": "2026-12-04T14:11"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-04T14:11",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -2304,7 +2347,7 @@
       "titulo": "n/d",
       "responsable": "Luis Fernando",
       "creada": "2026-08-31T13:26",
-      "estado": "QA",
+      "estado": "MERGE",
       "tramos": [
         {
           "etapa": "LEAD-REV",
@@ -2314,6 +2357,11 @@
         {
           "etapa": "QA",
           "inicio": "2026-12-03T12:06",
+          "fin": "2026-12-04T15:55"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-04T15:55",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -2329,11 +2377,6 @@
         {
           "etapa": "AI",
           "inicio": "2026-11-29T00:00",
-          "fin": "2026-12-01T12:34"
-        },
-        {
-          "etapa": "AI",
-          "inicio": "2026-12-01T12:34",
           "fin": "2026-12-01T15:42"
         },
         {
@@ -2389,6 +2432,26 @@
         {
           "etapa": "RET",
           "inicio": "2026-12-02T21:25",
+          "fin": "2026-12-03T21:53"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-03T21:53",
+          "fin": "2026-12-03T22:26"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-03T22:26",
+          "fin": "2026-12-04T00:49"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-04T00:49",
+          "fin": "2026-12-04T01:05"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-04T01:05",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -2399,6 +2462,20 @@
           "categoria": "El funcionamiento es incorrecto",
           "comentario": "38440",
           "resumen": "La revisión automática detectó que las respuestas que recibe el navegador todavía incluyen una credencial de acceso y la dirección directa del motor de IA, lo que incumple el criterio de no exponer secretos al cliente."
+        },
+        {
+          "fecha": "2026-12-03T22:26",
+          "desde": "AI",
+          "categoria": "El funcionamiento es incorrecto",
+          "comentario": "38468",
+          "resumen": "La revisión automática confirmó que el hallazgo anterior no se corrigió: las respuestas que recibe el navegador siguen incluyendo una credencial de acceso y la dirección directa del motor de IA."
+        },
+        {
+          "fecha": "2026-12-04T01:05",
+          "desde": "AI",
+          "categoria": "No cubre todos los escenarios o escenarios borde",
+          "comentario": "38471",
+          "resumen": "La revisión automática detectó que las respuestas de datos ya no exponen el motor de IA, pero la redirección que recibe el navegador todavía incluye su dirección con una credencial de acceso."
         }
       ]
     },
@@ -2407,7 +2484,7 @@
       "titulo": "n/d",
       "responsable": "Manny",
       "creada": "2026-09-09T17:07",
-      "estado": "RET",
+      "estado": "LEAD-REV",
       "tramos": [
         {
           "etapa": "DOR",
@@ -2432,6 +2509,16 @@
         {
           "etapa": "RET",
           "inicio": "2026-12-02T22:17",
+          "fin": "2026-12-04T00:49"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-04T00:49",
+          "fin": "2026-12-04T01:08"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-04T01:08",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -2480,7 +2567,7 @@
       "titulo": "n/d",
       "responsable": "Manny",
       "creada": "2026-09-09T17:08",
-      "estado": "RET",
+      "estado": "LEAD-REV",
       "tramos": [
         {
           "etapa": "DOR",
@@ -2500,6 +2587,26 @@
         {
           "etapa": "RET",
           "inicio": "2026-12-02T21:44",
+          "fin": "2026-12-03T21:53"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-03T21:53",
+          "fin": "2026-12-03T22:42"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-03T22:42",
+          "fin": "2026-12-04T00:49"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-04T00:49",
+          "fin": "2026-12-04T01:17"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-04T01:17",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -2563,15 +2670,28 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-11-11T18:08",
-      "estado": "QA",
+      "estado": "RET",
       "tramos": [
         {
           "etapa": "QA",
           "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-04T17:37"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-04T17:37",
           "fin": "2026-12-06T00:00"
         }
       ],
-      "retrabajos": []
+      "retrabajos": [
+        {
+          "fecha": "2026-12-04T17:37",
+          "desde": "QA",
+          "categoria": "No cubre todos los escenarios o escenarios borde",
+          "comentario": "38488",
+          "resumen": "QA encontró que la migración de plantillas por cuenta mueve a otra cuenta plantillas propias cuyo nombre coincide con el del tribunal y no copia algunas plantillas en uso, por lo que esas cuentas perderían acceso a ellas."
+        }
+      ]
     },
     {
       "clave": "CJJ-809",
@@ -2645,6 +2765,26 @@
           "resumen": "Al intentar la integración automática, la revisión detectó que un proceso de generación de reportes aún usa la forma de almacenamiento anterior, por lo que persiste el riesgo de sobrescritura que la tarjeta debía eliminar."
         }
       ]
+    },
+    {
+      "clave": "CJJ-811",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-11-13T15:54",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-04T14:40"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-04T14:40",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
     },
     {
       "clave": "CJJ-813",
@@ -2938,7 +3078,7 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-11-25T13:48",
-      "estado": "RET",
+      "estado": "LEAD-REV",
       "tramos": [
         {
           "etapa": "DOR",
@@ -2958,6 +3098,16 @@
         {
           "etapa": "RET",
           "inicio": "2026-12-02T16:04",
+          "fin": "2026-12-04T13:41"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-04T13:41",
+          "fin": "2026-12-04T14:12"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-04T14:12",
           "fin": "2026-12-06T00:00"
         }
       ],
@@ -3173,6 +3323,49 @@
       "retrabajos": []
     },
     {
+      "clave": "CJJ-880",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-12-01T16:35",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
+          "fin": "2026-12-04T13:28"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-04T13:28",
+          "fin": "2026-12-04T13:59"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-04T13:59",
+          "fin": "2026-12-04T14:14"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-04T14:14",
+          "fin": "2026-12-04T14:39"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-04T14:39",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": [
+        {
+          "fecha": "2026-12-04T13:59",
+          "desde": "AI",
+          "categoria": "Malas prácticas de programación",
+          "comentario": "38478",
+          "resumen": "La revisión automática detectó que el recorrido del historial de traslados y la validación de propiedad de documentos hacen una consulta por cada elemento, lo que incumple el criterio de rendimiento de la tarjeta."
+        }
+      ]
+    },
+    {
       "clave": "CJJ-883",
       "titulo": "n/d",
       "responsable": "Samuel",
@@ -3192,6 +3385,21 @@
         {
           "etapa": "LEAD-REV",
           "inicio": "2026-12-03T18:41",
+          "fin": "2026-12-06T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-884",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-12-02T22:30",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-11-29T00:00",
           "fin": "2026-12-06T00:00"
         }
       ],
