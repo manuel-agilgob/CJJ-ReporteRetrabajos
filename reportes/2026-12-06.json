@@ -1,0 +1,2635 @@
+{
+  "meta": {
+    "titulo": "Retrabajos del ciclo de entrega",
+    "subtitulo": "Transiciones a Retrabajo clasificadas por motivo según la taxonomía vigente, agrupadas por la etapa del flujo donde se detectaron.",
+    "etiquetaPeriodo": "2026-12-06 → 2026-12-12",
+    "periodoInicio": "2026-12-06",
+    "periodoFin": "2026-12-12",
+    "generado": "2026-12-07T19:04",
+    "responsable": "Ingeniería — Lead de entrega",
+    "fuente": "Jira (proyectos CJJ y CJJ-ExpedienteElectronico-2025) — consulta directa, clasificación por el agente",
+    "version": "v1.4"
+  },
+  "movimiento": {
+    "nota": "Transiciones de estado del changelog de Jira contadas por el día del estado destino; «Tarjetas fusionadas a develop» viene de los PR de GitHub con base develop fusionados ese día, cruzados con la clave de Jira (una tarjeta cuenta una vez por día).",
+    "series": [
+      {
+        "key": "DOR",
+        "nombre": "Listo para tomar",
+        "etapa": "DOR",
+        "fuente": "jira"
+      },
+      {
+        "key": "DEV",
+        "nombre": "Desarrollo",
+        "etapa": "DEV",
+        "fuente": "jira"
+      },
+      {
+        "key": "AI",
+        "nombre": "Revisión asistida",
+        "etapa": "AI",
+        "fuente": "jira"
+      },
+      {
+        "key": "LEAD-REV",
+        "nombre": "Revisión de lead",
+        "etapa": "LEAD-REV",
+        "fuente": "jira"
+      },
+      {
+        "key": "QA",
+        "nombre": "Pruebas",
+        "etapa": "QA",
+        "fuente": "jira"
+      },
+      {
+        "key": "MERGE",
+        "nombre": "Integración",
+        "etapa": "MERGE",
+        "fuente": "jira"
+      },
+      {
+        "key": "DEVELOP",
+        "nombre": "Tarjetas fusionadas a develop",
+        "etapa": "MERGE",
+        "fuente": "github"
+      },
+      {
+        "key": "SAND",
+        "nombre": "Sandbox",
+        "etapa": "SAND",
+        "fuente": "jira"
+      },
+      {
+        "key": "PROD",
+        "nombre": "Producción",
+        "etapa": "PROD",
+        "fuente": "jira"
+      },
+      {
+        "key": "RET",
+        "nombre": "Retrabajo",
+        "etapa": "RET",
+        "fuente": "jira"
+      }
+    ],
+    "dias": [
+      {
+        "fecha": "2026-12-06",
+        "valores": {}
+      },
+      {
+        "fecha": "2026-12-07",
+        "valores": {
+          "LEAD-REV": 21,
+          "QA": 11,
+          "SAND": 5,
+          "DOR": 8,
+          "MERGE": 6,
+          "RET": 3,
+          "DEV": 4,
+          "AI": 3,
+          "DEVELOP": 3
+        }
+      },
+      {
+        "fecha": "2026-12-08",
+        "valores": {}
+      },
+      {
+        "fecha": "2026-12-09",
+        "valores": {}
+      },
+      {
+        "fecha": "2026-12-10",
+        "valores": {}
+      },
+      {
+        "fecha": "2026-12-11",
+        "valores": {}
+      },
+      {
+        "fecha": "2026-12-12",
+        "valores": {}
+      }
+    ],
+    "tablero": {
+      "fecha": "2026-12-07T19:04",
+      "estados": [
+        {
+          "estado": "Listo para tomar",
+          "etapa": "DOR",
+          "n": 113
+        },
+        {
+          "estado": "Desarrollo",
+          "etapa": "DEV",
+          "n": 14
+        },
+        {
+          "estado": "Revisión asistida",
+          "etapa": "AI",
+          "n": 67
+        },
+        {
+          "estado": "Revisión de lead",
+          "etapa": "LEAD-REV",
+          "n": 65
+        },
+        {
+          "estado": "Pruebas",
+          "etapa": "QA",
+          "n": 13
+        },
+        {
+          "estado": "Integración",
+          "etapa": "MERGE",
+          "n": 0
+        },
+        {
+          "estado": "Sandbox",
+          "etapa": "SAND",
+          "n": 26
+        },
+        {
+          "estado": "Retrabajo",
+          "etapa": "RET",
+          "n": 7
+        }
+      ]
+    },
+    "abiertas": {
+      "inicio": {
+        "fecha": "2026-12-07T06:00",
+        "n": 97
+      },
+      "cierre": {
+        "fecha": "2026-12-07T19:04",
+        "n": 95
+      }
+    },
+    "fusionadas": [
+      {
+        "clave": "CJJ-810",
+        "fecha": "2026-12-07",
+        "repositorio": "nilo-expediente-core"
+      },
+      {
+        "clave": "CJJ-870",
+        "fecha": "2026-12-07",
+        "repositorio": "nilo-expediente-core"
+      },
+      {
+        "clave": "CJJ-874",
+        "fecha": "2026-12-07",
+        "repositorio": "nilo-expediente-ciudadano"
+      }
+    ]
+  },
+  "categorias": [
+    "El funcionamiento es incorrecto",
+    "No cubre todos los escenarios o escenarios borde",
+    "Regresión detectada en otra funcionalidad",
+    "No cumple lineamientos de UX/UI",
+    "El codigo produce un error (crash) en runtime o compilacion",
+    "Conflicto con la rama principal",
+    "Cambios solicitados por negocio después de entregar",
+    "No cumple definición de terminado (DoD)",
+    "No hay comentarios para categorizar",
+    "Error de QA - testing",
+    "OTRO, No se ajusta a ninguna categoria definida",
+    "Malas prácticas de programación",
+    "Fallan o faltan pruebas"
+  ],
+  "etapaPorDefecto": "LEAD-REV",
+  "etapas": [
+    {
+      "key": "DOR",
+      "sub": "Listo para tomar",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "key": "DEV",
+      "sub": "Desarrollo",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "key": "AI",
+      "sub": "Revisión asistida",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "key": "LEAD-REV",
+      "sub": "Revisión de lead",
+      "counts": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "key": "QA",
+      "sub": "Pruebas",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "key": "MERGE",
+      "sub": "Integración",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "key": "SAND",
+      "sub": "Sandbox",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nota": "Sandbox puede generar retrabajos cuando el despliegue revela un defecto antes de producción; es poco frecuente."
+    },
+    {
+      "key": "PROD",
+      "sub": "Producción",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sinRetrabajo": true,
+      "nota": "Producción no genera retrabajos: una corrección posterior al despliegue se registra como hotfix en la sección de hotfixes de despliegue, no como retorno de la actividad."
+    }
+  ],
+  "hotfixes": {
+    "nota": "Un hotfix es una corrección desplegada fuera del flujo normal para resolver un defecto ya liberado. No cuenta como retrabajo: la actividad no regresó a una etapa anterior, se abrió trabajo nuevo. Se identifica por el término «hotfix» en el nombre de la tarjeta o por la etiqueta «hotfix», y se cuenta en el periodo en que se creó.",
+    "ambientes": [
+      {
+        "ambiente": "SAND",
+        "nombre": "Sandbox",
+        "total": 0,
+        "delta": "0",
+        "direccion": "flat",
+        "horasMedia": "n/d",
+        "criticos": 0
+      },
+      {
+        "ambiente": "PROD",
+        "nombre": "Producción",
+        "total": 0,
+        "delta": "0",
+        "direccion": "flat",
+        "horasMedia": "n/d",
+        "criticos": 0
+      }
+    ],
+    "detalle": []
+  },
+  "colaboradores": [
+    {
+      "nombre": "Manny",
+      "rol": "Revisor",
+      "tarjetas": 0,
+      "matriz": {
+        "DOR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DEV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "AI": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LEAD-REV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QA": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "MERGE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "SAND": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "nombre": "Marck",
+      "rol": "Revisor",
+      "tarjetas": 2,
+      "matriz": {
+        "DOR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DEV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "AI": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LEAD-REV": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QA": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "MERGE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "SAND": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "nombre": "Rafael",
+      "rol": "Tech lead",
+      "tarjetas": 1,
+      "matriz": {
+        "DOR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DEV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "AI": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LEAD-REV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QA": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "MERGE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "SAND": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "nombre": "Samuel",
+      "rol": "Desarrollador",
+      "tarjetas": 10,
+      "matriz": {
+        "DOR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DEV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "AI": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LEAD-REV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QA": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "MERGE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "SAND": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "nombre": "Sebastián",
+      "rol": "Desarrollador",
+      "tarjetas": 10,
+      "matriz": {
+        "DOR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DEV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "AI": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LEAD-REV": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QA": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "MERGE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "SAND": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "nombre": "Manuel",
+      "rol": "QA",
+      "tarjetas": 0,
+      "matriz": {
+        "DOR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DEV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "AI": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LEAD-REV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QA": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "MERGE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "SAND": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "nombre": "Adrián",
+      "rol": "Desarrollador",
+      "tarjetas": 12,
+      "matriz": {
+        "DOR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DEV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "AI": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LEAD-REV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QA": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "MERGE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "SAND": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "nombre": "Alfonso",
+      "rol": "Scrum Master",
+      "tarjetas": 1,
+      "matriz": {
+        "DOR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DEV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "AI": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LEAD-REV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QA": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "MERGE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "SAND": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "nombre": "Karla",
+      "rol": "Scrum Master",
+      "tarjetas": 0,
+      "matriz": {
+        "DOR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DEV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "AI": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LEAD-REV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QA": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "MERGE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "SAND": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "nombre": "Christian",
+      "rol": "Revisora",
+      "tarjetas": 0,
+      "matriz": {
+        "DOR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DEV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "AI": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LEAD-REV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QA": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "MERGE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "SAND": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "nombre": "Juan José",
+      "rol": "Tech lead",
+      "tarjetas": 4,
+      "matriz": {
+        "DOR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DEV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "AI": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LEAD-REV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QA": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "MERGE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "SAND": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "nombre": "Luis Fernando",
+      "rol": "Desarrollador",
+      "tarjetas": 8,
+      "matriz": {
+        "DOR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DEV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "AI": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LEAD-REV": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QA": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "MERGE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "SAND": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "colaboradoresNota": "Se contabiliza al responsable de la tarjeta en el momento del retrabajo. Una tarjeta con varios retornos aporta un caso por cada transición a Retrabajo.",
+  "actividades": [
+    {
+      "clave": "CJJ-22",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2025-12-08T09:27",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T15:29"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T15:29",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-21",
+      "titulo": "n/d",
+      "responsable": "Alfonso",
+      "creada": "2025-12-19T09:58",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T14:35"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T14:35",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-63",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-02-05T13:01",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T15:37"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T15:37",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-77",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-02-12T11:23",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T15:41"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T15:41",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-132",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-03-09T10:08",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T15:43"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T15:43",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-186",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-04-08T20:17",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T15:44"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T15:44",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-193",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-04-08T20:17",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T15:46"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T15:46",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-195",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-04-08T20:18",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T15:58"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T15:58",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-197",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-04-08T20:18",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T16:17"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T16:17",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-232",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-04-08T23:22",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T16:21"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T16:21",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-291",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-05-27T09:20",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T16:24"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T16:24",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-297",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-05-27T09:20",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T16:26"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T16:26",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-405",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-06-19T11:09",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T16:28"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T16:28",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-451",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-07-06T10:54",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T16:29"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T16:29",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-452",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-07-06T12:09",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T16:34"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T16:34",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-454",
+      "titulo": "n/d",
+      "responsable": "Sin asignar",
+      "creada": "2026-07-06T14:01",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T16:35"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T16:35",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-466",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-07-14T11:28",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T16:38"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T16:38",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-488",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-07-29T10:57",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T11:35"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-07T11:35",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-645",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-08-19T17:39",
+      "estado": "SAND",
+      "tramos": [
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T10:09"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-07T10:09",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-667",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-08-31T13:26",
+      "estado": "SAND",
+      "tramos": [
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T10:09"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-07T10:09",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-668",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-08-31T13:26",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T14:07"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-07T14:07",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-669",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-08-31T13:26",
+      "estado": "SAND",
+      "tramos": [
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T10:09"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-07T10:09",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-728",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-09-23T10:00",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T16:43"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T16:43",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-803",
+      "titulo": "n/d",
+      "responsable": "Sin asignar",
+      "creada": "2026-11-12T12:13",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-810",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-11-13T13:43",
+      "estado": "SAND",
+      "tramos": [
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T09:06"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-07T09:06",
+          "fin": "2026-12-07T10:09"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-07T10:09",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-811",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-11-13T15:54",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-833",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-11-17T18:14",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T14:35"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-07T14:35",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-835",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-11-18T18:06",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T12:40"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-07T12:40",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-836",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-11-18T18:55",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T15:16"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-07T15:16",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-861",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-11-20T13:53",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-866",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-11-24T15:19",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-867",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-11-24T18:45",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-870",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-11-25T17:11",
+      "estado": "SAND",
+      "tramos": [
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T09:06"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-07T09:06",
+          "fin": "2026-12-07T10:09"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-07T10:09",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-874",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-11-26T09:47",
+      "estado": "MERGE",
+      "tramos": [
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T17:24"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-07T17:24",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-875",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-11-26T16:58",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T17:52"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-07T17:52",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-876",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-11-27T18:47",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T09:39"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-07T09:39",
+          "fin": "2026-12-07T09:40"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-07T09:40",
+          "fin": "2026-12-07T11:14"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-07T11:14",
+          "fin": "2026-12-07T11:38"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T11:38",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": [
+        {
+          "fecha": "2026-12-07T09:39",
+          "desde": "LEAD-REV",
+          "categoria": "El funcionamiento es incorrecto",
+          "comentario": "38495",
+          "resumen": "La revisión automática encontró que se permite crear una contestación sin el permiso de firma en lugar de rechazarla, y que la validación de campos obligatorios no sigue lo pedido en la tarjeta."
+        }
+      ]
+    },
+    {
+      "clave": "CJJ-877",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-11-30T16:02",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T10:01"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-07T10:01",
+          "fin": "2026-12-07T11:14"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-07T11:14",
+          "fin": "2026-12-07T11:27"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-07T11:27",
+          "fin": "2026-12-07T11:53"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T11:53",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": [
+        {
+          "fecha": "2026-12-07T10:01",
+          "desde": "LEAD-REV",
+          "categoria": "El funcionamiento es incorrecto",
+          "comentario": "38496",
+          "resumen": "La revisión automática encontró que, al agregar o cambiar días festivos, el vencimiento de las contestaciones no se recalcula con la configuración activa y sí se recalcula cuando no la hay."
+        }
+      ]
+    },
+    {
+      "clave": "CJJ-879",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-12-01T12:07",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T09:13"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-07T09:13",
+          "fin": "2026-12-07T09:22"
+        },
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-07T09:22",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-880",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-12-01T16:35",
+      "estado": "RET",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T16:35"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-07T16:35",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": [
+        {
+          "fecha": "2026-12-07T16:35",
+          "desde": "LEAD-REV",
+          "categoria": "El funcionamiento es incorrecto",
+          "comentario": "38530",
+          "resumen": "En la revisión, la pestaña de primera instancia mostró también documentos agregados en la segunda instancia, y al cambiar de pestaña los documentos se mezclan."
+        }
+      ]
+    },
+    {
+      "clave": "CJJ-884",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-12-02T22:30",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-07T10:32"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-07T10:32",
+          "fin": "2026-12-07T11:39"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-07T11:39",
+          "fin": "2026-12-07T12:02"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-07T12:02",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-885",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-12-03T17:50",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-886",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-12-03T21:30",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-887",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-12-04T11:20",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    }
+  ]
+}
