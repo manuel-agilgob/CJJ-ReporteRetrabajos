@@ -5,7 +5,7 @@
     "etiquetaPeriodo": "2026-12-06 → 2026-12-12",
     "periodoInicio": "2026-12-06",
     "periodoFin": "2026-12-12",
-    "generado": "2026-12-08T19:05",
+    "generado": "2026-12-09T19:05",
     "responsable": "Ingeniería — Lead de entrega",
     "fuente": "Jira (proyectos CJJ y CJJ-ExpedienteElectronico-2025) — consulta directa, clasificación por el agente",
     "version": "v1.4"
@@ -96,19 +96,27 @@
       {
         "fecha": "2026-12-08",
         "valores": {
-          "QA": 13,
+          "QA": 16,
           "RET": 5,
           "DOR": 5,
           "MERGE": 6,
-          "AI": 7,
-          "LEAD-REV": 6,
-          "DEV": 3,
+          "AI": 8,
+          "LEAD-REV": 7,
+          "DEV": 4,
           "DEVELOP": 3
         }
       },
       {
         "fecha": "2026-12-09",
-        "valores": {}
+        "valores": {
+          "QA": 6,
+          "MERGE": 2,
+          "AI": 1,
+          "LEAD-REV": 1,
+          "DOR": 3,
+          "RET": 3,
+          "DEVELOP": 1
+        }
       },
       {
         "fecha": "2026-12-10",
@@ -124,17 +132,17 @@
       }
     ],
     "tablero": {
-      "fecha": "2026-12-08T19:05",
+      "fecha": "2026-12-09T19:05",
       "estados": [
         {
           "estado": "Listo para tomar",
           "etapa": "DOR",
-          "n": 115
+          "n": 116
         },
         {
           "estado": "Desarrollo",
           "etapa": "DEV",
-          "n": 13
+          "n": 14
         },
         {
           "estado": "Revisión asistida",
@@ -144,27 +152,27 @@
         {
           "estado": "Revisión de lead",
           "etapa": "LEAD-REV",
-          "n": 68
+          "n": 69
         },
         {
           "estado": "Pruebas",
           "etapa": "QA",
-          "n": 11
+          "n": 10
         },
         {
           "estado": "Integración",
           "etapa": "MERGE",
-          "n": 4
+          "n": 5
         },
         {
           "estado": "Sandbox",
           "etapa": "SAND",
-          "n": 25
+          "n": 23
         },
         {
           "estado": "Retrabajo",
           "etapa": "RET",
-          "n": 8
+          "n": 11
         }
       ]
     },
@@ -174,8 +182,8 @@
         "n": 97
       },
       "cierre": {
-        "fecha": "2026-12-08T19:05",
-        "n": 96
+        "fecha": "2026-12-09T19:05",
+        "n": 100
       }
     },
     "fusionadas": [
@@ -207,6 +215,11 @@
       {
         "clave": "CJJ-875",
         "fecha": "2026-12-08",
+        "repositorio": "nilo-expediente-core"
+      },
+      {
+        "clave": "CJJ-488",
+        "fecha": "2026-12-09",
         "repositorio": "nilo-expediente-core"
       }
     ]
@@ -309,7 +322,7 @@
       "sub": "Pruebas",
       "counts": [
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -346,11 +359,11 @@
       "key": "SAND",
       "sub": "Sandbox",
       "counts": [
+        2,
+        0,
+        0,
+        0,
         1,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -524,7 +537,7 @@
     {
       "nombre": "Marck",
       "rol": "Revisor",
-      "tarjetas": 3,
+      "tarjetas": 4,
       "matriz": {
         "DOR": [
           0,
@@ -748,7 +761,7 @@
     {
       "nombre": "Samuel",
       "rol": "Desarrollador",
-      "tarjetas": 11,
+      "tarjetas": 12,
       "matriz": {
         "DOR": [
           0,
@@ -860,7 +873,7 @@
     {
       "nombre": "Sebastián",
       "rol": "Desarrollador",
-      "tarjetas": 10,
+      "tarjetas": 12,
       "matriz": {
         "DOR": [
           0,
@@ -953,11 +966,11 @@
           0
         ],
         "SAND": [
+          1,
           0,
           0,
           0,
-          0,
-          0,
+          1,
           0,
           0,
           0,
@@ -1084,7 +1097,7 @@
     {
       "nombre": "Adrián",
       "rol": "Desarrollador",
-      "tarjetas": 12,
+      "tarjetas": 13,
       "matriz": {
         "DOR": [
           0,
@@ -1148,7 +1161,7 @@
         ],
         "QA": [
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -2101,7 +2114,7 @@
       "titulo": "n/d",
       "responsable": "Samuel",
       "creada": "2026-07-29T10:57",
-      "estado": "QA",
+      "estado": "MERGE",
       "tramos": [
         {
           "etapa": "LEAD-REV",
@@ -2111,6 +2124,11 @@
         {
           "etapa": "QA",
           "inicio": "2026-12-07T11:35",
+          "fin": "2026-12-09T17:31"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-09T17:31",
           "fin": "2026-12-13T00:00"
         }
       ],
@@ -2139,7 +2157,7 @@
     {
       "clave": "CJJ-667",
       "titulo": "n/d",
-      "responsable": "Sin asignar",
+      "responsable": "Adrián",
       "creada": "2026-08-31T13:26",
       "estado": "RET",
       "tramos": [
@@ -2174,7 +2192,7 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-08-31T13:26",
-      "estado": "QA",
+      "estado": "RET",
       "tramos": [
         {
           "etapa": "LEAD-REV",
@@ -2184,10 +2202,23 @@
         {
           "etapa": "QA",
           "inicio": "2026-12-07T14:07",
+          "fin": "2026-12-09T16:12"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-09T16:12",
           "fin": "2026-12-13T00:00"
         }
       ],
-      "retrabajos": []
+      "retrabajos": [
+        {
+          "fecha": "2026-12-09T16:12",
+          "desde": "QA",
+          "categoria": "No cubre todos los escenarios o escenarios borde",
+          "comentario": "38583",
+          "resumen": "En pruebas, al abrir desde el correo el enlace de una notificación de audiencia, también quedó marcada como leída otra notificación pendiente del mismo ciudadano en un expediente distinto."
+        }
+      ]
     },
     {
       "clave": "CJJ-669",
@@ -2318,6 +2349,34 @@
         }
       ],
       "retrabajos": []
+    },
+    {
+      "clave": "CJJ-808",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-11-13T11:08",
+      "estado": "RET",
+      "tramos": [
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-09T14:02"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-09T14:02",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": [
+        {
+          "fecha": "2026-12-09T14:02",
+          "desde": "SAND",
+          "categoria": "El codigo produce un error (crash) en runtime o compilacion",
+          "comentario": "38581",
+          "resumen": "En sandbox, el reporte de expedientes devuelve un error de tiempo de espera del servidor al seleccionar un juzgado."
+        }
+      ]
     },
     {
       "clave": "CJJ-810",
@@ -2472,11 +2531,69 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-11-20T13:53",
-      "estado": "DOR",
+      "estado": "LEAD-REV",
       "tramos": [
         {
           "etapa": "DOR",
           "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-09T01:41"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-09T01:41",
+          "fin": "2026-12-09T01:56"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-09T01:56",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-864",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-11-23T17:57",
+      "estado": "RET",
+      "tramos": [
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-09T13:45"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-09T13:45",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": [
+        {
+          "fecha": "2026-12-09T13:45",
+          "desde": "SAND",
+          "categoria": "El funcionamiento es incorrecto",
+          "comentario": "38580",
+          "resumen": "En sandbox, al configurar la regla para un partido judicial y un juzgado específico, la regla también se aplicó a juzgados que no se configuraron."
+        }
+      ]
+    },
+    {
+      "clave": "CJJ-865",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-11-23T20:26",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-09T15:40"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-09T15:40",
           "fin": "2026-12-13T00:00"
         }
       ],
@@ -2507,11 +2624,16 @@
       "titulo": "n/d",
       "responsable": "Luis Fernando",
       "creada": "2026-11-24T18:45",
-      "estado": "DOR",
+      "estado": "DEV",
       "tramos": [
         {
           "etapa": "DOR",
           "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-08T20:02"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-08T20:02",
           "fin": "2026-12-13T00:00"
         }
       ],
@@ -2716,7 +2838,7 @@
     {
       "clave": "CJJ-880",
       "titulo": "n/d",
-      "responsable": "Marck",
+      "responsable": "Adrián",
       "creada": "2026-12-01T16:35",
       "estado": "RET",
       "tramos": [
@@ -2762,6 +2884,31 @@
           "resumen": "En la revisión, el usuario de primera instancia ve en la vista de expediente completo documentos agregados en segunda instancia que nunca se remitieron."
         }
       ]
+    },
+    {
+      "clave": "CJJ-881",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-12-01T19:05",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-08T23:14"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-08T23:14",
+          "fin": "2026-12-08T23:50"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-08T23:50",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
     },
     {
       "clave": "CJJ-883",
@@ -2919,6 +3066,51 @@
         {
           "etapa": "LEAD-REV",
           "inicio": "2026-12-08T18:05",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-899",
+      "titulo": "n/d",
+      "responsable": "Sin asignar",
+      "creada": "2026-12-09T10:31",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-902",
+      "titulo": "n/d",
+      "responsable": "Sin asignar",
+      "creada": "2026-12-09T17:01",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-903",
+      "titulo": "n/d",
+      "responsable": "Sin asignar",
+      "creada": "2026-12-09T17:41",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
           "fin": "2026-12-13T00:00"
         }
       ],
