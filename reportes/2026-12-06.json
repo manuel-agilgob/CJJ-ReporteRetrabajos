@@ -5,7 +5,7 @@
     "etiquetaPeriodo": "2026-12-06 → 2026-12-12",
     "periodoInicio": "2026-12-06",
     "periodoFin": "2026-12-12",
-    "generado": "2026-12-09T19:05",
+    "generado": "2026-12-10T19:05",
     "responsable": "Ingeniería — Lead de entrega",
     "fuente": "Jira (proyectos CJJ y CJJ-ExpedienteElectronico-2025) — consulta directa, clasificación por el agente",
     "version": "v1.4"
@@ -109,7 +109,7 @@
       {
         "fecha": "2026-12-09",
         "valores": {
-          "QA": 6,
+          "QA": 7,
           "MERGE": 2,
           "AI": 1,
           "LEAD-REV": 1,
@@ -120,7 +120,11 @@
       },
       {
         "fecha": "2026-12-10",
-        "valores": {}
+        "valores": {
+          "DEV": 1,
+          "QA": 1,
+          "SAND": 4
+        }
       },
       {
         "fecha": "2026-12-11",
@@ -132,7 +136,7 @@
       }
     ],
     "tablero": {
-      "fecha": "2026-12-09T19:05",
+      "fecha": "2026-12-10T19:05",
       "estados": [
         {
           "estado": "Listo para tomar",
@@ -142,7 +146,7 @@
         {
           "estado": "Desarrollo",
           "etapa": "DEV",
-          "n": 14
+          "n": 15
         },
         {
           "estado": "Revisión asistida",
@@ -152,27 +156,27 @@
         {
           "estado": "Revisión de lead",
           "etapa": "LEAD-REV",
-          "n": 69
+          "n": 68
         },
         {
           "estado": "Pruebas",
           "etapa": "QA",
-          "n": 10
+          "n": 11
         },
         {
           "estado": "Integración",
           "etapa": "MERGE",
-          "n": 5
+          "n": 0
         },
         {
           "estado": "Sandbox",
           "etapa": "SAND",
-          "n": 23
+          "n": 26
         },
         {
           "estado": "Retrabajo",
           "etapa": "RET",
-          "n": 11
+          "n": 8
         }
       ]
     },
@@ -182,8 +186,8 @@
         "n": 97
       },
       "cierre": {
-        "fecha": "2026-12-09T19:05",
-        "n": 100
+        "fecha": "2026-12-10T19:05",
+        "n": 96
       }
     },
     "fusionadas": [
@@ -537,7 +541,7 @@
     {
       "nombre": "Marck",
       "rol": "Revisor",
-      "tarjetas": 4,
+      "tarjetas": 5,
       "matriz": {
         "DOR": [
           0,
@@ -761,7 +765,7 @@
     {
       "nombre": "Samuel",
       "rol": "Desarrollador",
-      "tarjetas": 12,
+      "tarjetas": 13,
       "matriz": {
         "DOR": [
           0,
@@ -1657,7 +1661,7 @@
     {
       "nombre": "Luis Fernando",
       "rol": "Desarrollador",
-      "tarjetas": 9,
+      "tarjetas": 10,
       "matriz": {
         "DOR": [
           0,
@@ -2159,7 +2163,7 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-08-31T13:26",
-      "estado": "RET",
+      "estado": "SAND",
       "tramos": [
         {
           "etapa": "MERGE",
@@ -2174,6 +2178,11 @@
         {
           "etapa": "RET",
           "inicio": "2026-12-08T14:19",
+          "fin": "2026-12-10T10:13"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-10T10:13",
           "fin": "2026-12-13T00:00"
         }
       ],
@@ -2336,6 +2345,26 @@
       "retrabajos": []
     },
     {
+      "clave": "CJJ-777",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-10-27T23:06",
+      "estado": "DEV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-10T09:32"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-10T09:32",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
       "clave": "CJJ-803",
       "titulo": "n/d",
       "responsable": "Sin asignar",
@@ -2355,7 +2384,7 @@
       "titulo": "n/d",
       "responsable": "Sebastián",
       "creada": "2026-11-13T11:08",
-      "estado": "RET",
+      "estado": "SAND",
       "tramos": [
         {
           "etapa": "SAND",
@@ -2365,6 +2394,11 @@
         {
           "etapa": "RET",
           "inicio": "2026-12-09T14:02",
+          "fin": "2026-12-10T10:04"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-10T10:04",
           "fin": "2026-12-13T00:00"
         }
       ],
@@ -2552,11 +2586,31 @@
       "retrabajos": []
     },
     {
+      "clave": "CJJ-862",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-11-20T19:48",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-06T00:00",
+          "fin": "2026-12-09T22:43"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-09T22:43",
+          "fin": "2026-12-13T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
       "clave": "CJJ-864",
       "titulo": "n/d",
       "responsable": "Sebastián",
       "creada": "2026-11-23T17:57",
-      "estado": "RET",
+      "estado": "SAND",
       "tramos": [
         {
           "etapa": "SAND",
@@ -2566,6 +2620,11 @@
         {
           "etapa": "RET",
           "inicio": "2026-12-09T13:45",
+          "fin": "2026-12-10T09:59"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-10T09:59",
           "fin": "2026-12-13T00:00"
         }
       ],
