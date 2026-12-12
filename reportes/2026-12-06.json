@@ -5,7 +5,7 @@
     "etiquetaPeriodo": "2026-12-06 → 2026-12-12",
     "periodoInicio": "2026-12-06",
     "periodoFin": "2026-12-12",
-    "generado": "2026-12-10T19:05",
+    "generado": "2026-12-11T19:04",
     "responsable": "Ingeniería — Lead de entrega",
     "fuente": "Jira (proyectos CJJ y CJJ-ExpedienteElectronico-2025) — consulta directa, clasificación por el agente",
     "version": "v1.4"
@@ -136,7 +136,7 @@
       }
     ],
     "tablero": {
-      "fecha": "2026-12-10T19:05",
+      "fecha": "2026-12-11T19:04",
       "estados": [
         {
           "estado": "Listo para tomar",
@@ -186,7 +186,7 @@
         "n": 97
       },
       "cierre": {
-        "fecha": "2026-12-10T19:05",
+        "fecha": "2026-12-11T19:00",
         "n": 96
       }
     },
