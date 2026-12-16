@@ -5,7 +5,7 @@
     "etiquetaPeriodo": "2026-12-13 → 2026-12-19",
     "periodoInicio": "2026-12-13",
     "periodoFin": "2026-12-19",
-    "generado": "2026-12-14T19:05",
+    "generado": "2026-12-15T19:04",
     "responsable": "Ingeniería — Lead de entrega",
     "fuente": "Jira (proyectos CJJ y CJJ-ExpedienteElectronico-2025) — consulta directa, clasificación por el agente",
     "version": "v1.4"
@@ -94,7 +94,15 @@
       },
       {
         "fecha": "2026-12-15",
-        "valores": {}
+        "valores": {
+          "DOR": 7,
+          "DEV": 1,
+          "AI": 2,
+          "QA": 8,
+          "MERGE": 2,
+          "DEVELOP": 1,
+          "RET": 1
+        }
       },
       {
         "fecha": "2026-12-16",
@@ -114,22 +122,22 @@
       }
     ],
     "tablero": {
-      "fecha": "2026-12-14T19:05",
+      "fecha": "2026-12-15T19:04",
       "estados": [
         {
           "estado": "Listo para tomar",
           "etapa": "DOR",
-          "n": 99
+          "n": 106
         },
         {
           "estado": "Desarrollo",
           "etapa": "DEV",
-          "n": 14
+          "n": 13
         },
         {
           "estado": "Revisión asistida",
           "etapa": "AI",
-          "n": 70
+          "n": 68
         },
         {
           "estado": "Revisión de lead",
@@ -139,12 +147,12 @@
         {
           "estado": "Pruebas",
           "etapa": "QA",
-          "n": 10
+          "n": 11
         },
         {
           "estado": "Integración",
           "etapa": "MERGE",
-          "n": 0
+          "n": 1
         },
         {
           "estado": "Sandbox",
@@ -154,7 +162,7 @@
         {
           "estado": "Retrabajo",
           "etapa": "RET",
-          "n": 7
+          "n": 8
         }
       ]
     },
@@ -164,7 +172,7 @@
         "n": 96
       },
       "cierre": {
-        "fecha": "2026-12-14T19:05",
+        "fecha": "2026-12-15T19:04",
         "n": 97
       }
     },
@@ -172,6 +180,11 @@
       {
         "clave": "CJJ-833",
         "fecha": "2026-12-14",
+        "repositorio": "nilo-expediente-core"
+      },
+      {
+        "clave": "CJJ-836",
+        "fecha": "2026-12-15",
         "repositorio": "nilo-expediente-core"
       }
     ]
@@ -191,7 +204,7 @@
     "Malas prácticas de programación",
     "Fallan o faltan pruebas"
   ],
-  "etapaPorDefecto": "DOR",
+  "etapaPorDefecto": "AI",
   "etapas": [
     {
       "key": "DOR",
@@ -235,7 +248,7 @@
       "key": "AI",
       "sub": "Revisión asistida",
       "counts": [
-        0,
+        1,
         0,
         0,
         0,
@@ -1049,7 +1062,7 @@
     {
       "nombre": "Adrián",
       "rol": "Desarrollador",
-      "tarjetas": 2,
+      "tarjetas": 3,
       "matriz": {
         "DOR": [
           0,
@@ -1609,7 +1622,7 @@
     {
       "nombre": "Luis Fernando",
       "rol": "Desarrollador",
-      "tarjetas": 1,
+      "tarjetas": 2,
       "matriz": {
         "DOR": [
           0,
@@ -1642,7 +1655,7 @@
           0
         ],
         "AI": [
-          0,
+          1,
           0,
           0,
           0,
@@ -2036,7 +2049,7 @@
       "titulo": "n/d",
       "responsable": "Luis Fernando",
       "creada": "2026-10-27T23:06",
-      "estado": "AI",
+      "estado": "RET",
       "tramos": [
         {
           "etapa": "DEV",
@@ -2046,10 +2059,23 @@
         {
           "etapa": "AI",
           "inicio": "2026-12-14T18:46",
+          "fin": "2026-12-15T16:14"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-15T16:14",
           "fin": "2026-12-20T00:00"
         }
       ],
-      "retrabajos": []
+      "retrabajos": [
+        {
+          "fecha": "2026-12-15T16:14",
+          "desde": "AI",
+          "categoria": "El funcionamiento es incorrecto",
+          "comentario": "38644",
+          "resumen": "La revisión encontró criterios de aceptación sin cumplir: funciones de los modelos mal declaradas, cambios de modelo sin el aviso previo requerido, validación de configuración fuera del arranque y un catálogo de modelos incompleto."
+        }
+      ]
     },
     {
       "clave": "CJJ-794",
@@ -2142,6 +2168,26 @@
       "retrabajos": []
     },
     {
+      "clave": "CJJ-836",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-11-18T18:55",
+      "estado": "MERGE",
+      "tramos": [
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-13T00:00",
+          "fin": "2026-12-15T14:26"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-15T14:26",
+          "fin": "2026-12-20T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
       "clave": "CJJ-862",
       "titulo": "n/d",
       "responsable": "Samuel",
@@ -2192,6 +2238,31 @@
       "retrabajos": []
     },
     {
+      "clave": "CJJ-867",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-11-24T18:45",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-13T00:00",
+          "fin": "2026-12-15T14:02"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-15T14:02",
+          "fin": "2026-12-15T14:43"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-15T14:43",
+          "fin": "2026-12-20T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
       "clave": "CJJ-874",
       "titulo": "n/d",
       "responsable": "Samuel",
@@ -2236,7 +2307,7 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-12-03T21:30",
-      "estado": "AI",
+      "estado": "QA",
       "tramos": [
         {
           "etapa": "DOR",
@@ -2246,6 +2317,11 @@
         {
           "etapa": "AI",
           "inicio": "2026-12-14T17:46",
+          "fin": "2026-12-15T16:14"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-15T16:14",
           "fin": "2026-12-20T00:00"
         }
       ],
@@ -2321,6 +2397,111 @@
         {
           "etapa": "DOR",
           "inicio": "2026-12-13T00:00",
+          "fin": "2026-12-20T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-909",
+      "titulo": "n/d",
+      "responsable": "Sin asignar",
+      "creada": "2026-12-15T10:54",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-15T10:54",
+          "fin": "2026-12-20T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-910",
+      "titulo": "n/d",
+      "responsable": "Sin asignar",
+      "creada": "2026-12-15T10:54",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-15T10:54",
+          "fin": "2026-12-20T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-911",
+      "titulo": "n/d",
+      "responsable": "Sin asignar",
+      "creada": "2026-12-15T10:54",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-15T10:54",
+          "fin": "2026-12-20T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-912",
+      "titulo": "n/d",
+      "responsable": "Sin asignar",
+      "creada": "2026-12-15T10:54",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-15T10:54",
+          "fin": "2026-12-20T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-913",
+      "titulo": "n/d",
+      "responsable": "Sin asignar",
+      "creada": "2026-12-15T10:54",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-15T10:54",
+          "fin": "2026-12-20T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-914",
+      "titulo": "n/d",
+      "responsable": "Sin asignar",
+      "creada": "2026-12-15T10:54",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-15T10:54",
+          "fin": "2026-12-20T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-915",
+      "titulo": "n/d",
+      "responsable": "Sin asignar",
+      "creada": "2026-12-15T16:06",
+      "estado": "DOR",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-15T16:06",
           "fin": "2026-12-20T00:00"
         }
       ],
