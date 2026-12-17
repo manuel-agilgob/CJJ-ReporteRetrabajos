@@ -5,7 +5,7 @@
     "etiquetaPeriodo": "2026-12-13 → 2026-12-19",
     "periodoInicio": "2026-12-13",
     "periodoFin": "2026-12-19",
-    "generado": "2026-12-15T19:04",
+    "generado": "2026-12-16T19:04",
     "responsable": "Ingeniería — Lead de entrega",
     "fuente": "Jira (proyectos CJJ y CJJ-ExpedienteElectronico-2025) — consulta directa, clasificación por el agente",
     "version": "v1.4"
@@ -106,7 +106,11 @@
       },
       {
         "fecha": "2026-12-16",
-        "valores": {}
+        "valores": {
+          "AI": 4,
+          "MERGE": 2,
+          "RET": 2
+        }
       },
       {
         "fecha": "2026-12-17",
@@ -122,7 +126,7 @@
       }
     ],
     "tablero": {
-      "fecha": "2026-12-15T19:04",
+      "fecha": "2026-12-16T19:04",
       "estados": [
         {
           "estado": "Listo para tomar",
@@ -137,7 +141,7 @@
         {
           "estado": "Revisión asistida",
           "etapa": "AI",
-          "n": 68
+          "n": 72
         },
         {
           "estado": "Revisión de lead",
@@ -147,12 +151,12 @@
         {
           "estado": "Pruebas",
           "etapa": "QA",
-          "n": 11
+          "n": 9
         },
         {
           "estado": "Integración",
           "etapa": "MERGE",
-          "n": 1
+          "n": 0
         },
         {
           "estado": "Sandbox",
@@ -162,7 +166,7 @@
         {
           "estado": "Retrabajo",
           "etapa": "RET",
-          "n": 8
+          "n": 6
         }
       ]
     },
@@ -172,7 +176,7 @@
         "n": 96
       },
       "cierre": {
-        "fecha": "2026-12-15T19:04",
+        "fecha": "2026-12-16T19:04",
         "n": 97
       }
     },
@@ -204,7 +208,7 @@
     "Malas prácticas de programación",
     "Fallan o faltan pruebas"
   ],
-  "etapaPorDefecto": "AI",
+  "etapaPorDefecto": "MERGE",
   "etapas": [
     {
       "key": "DOR",
@@ -312,7 +316,7 @@
         0,
         0,
         0,
-        0,
+        2,
         0,
         0,
         0,
@@ -811,7 +815,7 @@
           0,
           0,
           0,
-          0,
+          2,
           0,
           0,
           0,
@@ -1062,7 +1066,7 @@
     {
       "nombre": "Adrián",
       "rol": "Desarrollador",
-      "tarjetas": 3,
+      "tarjetas": 5,
       "matriz": {
         "DOR": [
           0,
@@ -1785,6 +1789,26 @@
       "retrabajos": []
     },
     {
+      "clave": "CJJ-668",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-08-31T13:26",
+      "estado": "AI",
+      "tramos": [
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-13T00:00",
+          "fin": "2026-12-16T09:06"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-16T09:06",
+          "fin": "2026-12-20T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
       "clave": "CJJ-672",
       "titulo": "n/d",
       "responsable": "Sin asignar",
@@ -2192,30 +2216,76 @@
       "titulo": "n/d",
       "responsable": "Samuel",
       "creada": "2026-11-20T19:48",
-      "estado": "QA",
+      "estado": "AI",
       "tramos": [
         {
           "etapa": "QA",
           "inicio": "2026-12-13T00:00",
+          "fin": "2026-12-16T15:50"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-16T15:50",
+          "fin": "2026-12-16T15:51"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-16T15:51",
+          "fin": "2026-12-16T16:00"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-16T16:00",
           "fin": "2026-12-20T00:00"
         }
       ],
-      "retrabajos": []
+      "retrabajos": [
+        {
+          "fecha": "2026-12-16T15:51",
+          "desde": "MERGE",
+          "categoria": "No cumple definición de terminado (DoD)",
+          "comentario": "38656",
+          "resumen": "La integración automática no se realizó porque uno de los cambios se subió después de la revisión asistida y no fue revisado junto con el resto del entregable."
+        }
+      ]
     },
     {
       "clave": "CJJ-865",
       "titulo": "n/d",
       "responsable": "Samuel",
       "creada": "2026-11-23T20:26",
-      "estado": "QA",
+      "estado": "AI",
       "tramos": [
         {
           "etapa": "QA",
           "inicio": "2026-12-13T00:00",
+          "fin": "2026-12-16T15:51"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-16T15:51",
+          "fin": "2026-12-16T15:52"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-16T15:52",
+          "fin": "2026-12-16T16:00"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-16T16:00",
           "fin": "2026-12-20T00:00"
         }
       ],
-      "retrabajos": []
+      "retrabajos": [
+        {
+          "fecha": "2026-12-16T15:52",
+          "desde": "MERGE",
+          "categoria": "No cumple definición de terminado (DoD)",
+          "comentario": "38657",
+          "resumen": "La integración automática no se realizó porque la revisión asistida de algunos cambios quedó registrada después de la aprobación del líder técnico, en orden inverso al que exige el proceso."
+        }
+      ]
     },
     {
       "clave": "CJJ-866",
@@ -2297,6 +2367,26 @@
         {
           "etapa": "SAND",
           "inicio": "2026-12-14T15:12",
+          "fin": "2026-12-20T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-880",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-12-01T16:35",
+      "estado": "AI",
+      "tramos": [
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-13T00:00",
+          "fin": "2026-12-16T18:24"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-16T18:24",
           "fin": "2026-12-20T00:00"
         }
       ],
