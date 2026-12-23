@@ -5,7 +5,7 @@
     "etiquetaPeriodo": "2026-12-20 → 2026-12-26",
     "periodoInicio": "2026-12-20",
     "periodoFin": "2026-12-26",
-    "generado": "2026-12-21T19:05",
+    "generado": "2026-12-22T19:05",
     "responsable": "Ingeniería — Lead de entrega",
     "fuente": "Jira (proyectos CJJ y CJJ-ExpedienteElectronico-2025) — consulta directa, clasificación por el agente",
     "version": "v1.4"
@@ -92,7 +92,17 @@
       },
       {
         "fecha": "2026-12-22",
-        "valores": {}
+        "valores": {
+          "DOR": 3,
+          "DEV": 5,
+          "AI": 9,
+          "LEAD-REV": 10,
+          "QA": 19,
+          "MERGE": 4,
+          "DEVELOP": 2,
+          "SAND": 5,
+          "RET": 4
+        }
       },
       {
         "fecha": "2026-12-23",
@@ -112,27 +122,27 @@
       }
     ],
     "tablero": {
-      "fecha": "2026-12-21T19:05",
+      "fecha": "2026-12-22T19:05",
       "estados": [
         {
           "estado": "Listo para tomar",
           "etapa": "DOR",
-          "n": 107
+          "n": 102
         },
         {
           "estado": "Desarrollo",
           "etapa": "DEV",
-          "n": 17
+          "n": 16
         },
         {
           "estado": "Revisión asistida",
           "etapa": "AI",
-          "n": 70
+          "n": 68
         },
         {
           "estado": "Revisión de lead",
           "etapa": "LEAD-REV",
-          "n": 75
+          "n": 76
         },
         {
           "estado": "Pruebas",
@@ -142,17 +152,17 @@
         {
           "estado": "Integración",
           "etapa": "MERGE",
-          "n": 1
+          "n": 3
         },
         {
           "estado": "Sandbox",
           "etapa": "SAND",
-          "n": 32
+          "n": 35
         },
         {
           "estado": "Retrabajo",
           "etapa": "RET",
-          "n": 6
+          "n": 7
         }
       ]
     },
@@ -162,11 +172,22 @@
         "n": 98
       },
       "cierre": {
-        "fecha": "2026-12-21T19:05",
+        "fecha": "2026-12-22T19:05",
         "n": 100
       }
     },
-    "fusionadas": []
+    "fusionadas": [
+      {
+        "clave": "CJJ-868",
+        "fecha": "2026-12-22",
+        "repositorio": "nilo-expediente-core"
+      },
+      {
+        "clave": "CJJ-886",
+        "fecha": "2026-12-22",
+        "repositorio": "nilo-expediente-core"
+      }
+    ]
   },
   "categorias": [
     "El funcionamiento es incorrecto",
@@ -197,7 +218,7 @@
         0,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -247,6 +268,8 @@
       "sub": "Revisión de lead",
       "counts": [
         0,
+        1,
+        1,
         0,
         0,
         0,
@@ -255,9 +278,7 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
+        1,
         0
       ]
     },
@@ -347,10 +368,10 @@
       {
         "ambiente": "SAND",
         "nombre": "Sandbox",
-        "total": 1,
-        "delta": "0",
-        "direccion": "flat",
-        "horasMedia": "1.5",
+        "total": 2,
+        "delta": "+1",
+        "direccion": "up",
+        "horasMedia": "4.0",
         "criticos": 0
       },
       {
@@ -370,7 +391,16 @@
         "titulo": "Funcionario – Detalle del expediente / Promociones – Comentarios muestra \"email:\" con el comentario en promociones cargadas desde el funcionario",
         "causa": "Regresión detectada en otra funcionalidad",
         "severidad": "Mayor",
-        "horas": "1.5",
+        "horas": "4.1",
+        "fecha": "2026-12-21"
+      },
+      {
+        "clave": "CJJ-937",
+        "ambiente": "SAND",
+        "titulo": "Funcionario / Ciudadano – Documentos remitidos del TOCA – El ciudadano no ve los anexos cuando la primera instancia le da vista desde el expediente",
+        "causa": "No cubre todos los escenarios o escenarios borde",
+        "severidad": "Mayor",
+        "horas": "4.0",
         "fecha": "2026-12-21"
       }
     ]
@@ -603,7 +633,7 @@
     {
       "nombre": "Rafael",
       "rol": "Tech lead",
-      "tarjetas": 0,
+      "tarjetas": 1,
       "matriz": {
         "DOR": [
           0,
@@ -774,7 +804,7 @@
           0,
           0,
           0,
-          0,
+          1,
           0
         ],
         "QA": [
@@ -1051,7 +1081,7 @@
     {
       "nombre": "Adrián",
       "rol": "Desarrollador",
-      "tarjetas": 6,
+      "tarjetas": 7,
       "matriz": {
         "DOR": [
           0,
@@ -1062,7 +1092,7 @@
           0,
           0,
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -1387,7 +1417,7 @@
     {
       "nombre": "Christian",
       "rol": "Revisora",
-      "tarjetas": 0,
+      "tarjetas": 1,
       "matriz": {
         "DOR": [
           0,
@@ -1611,7 +1641,7 @@
     {
       "nombre": "Luis Fernando",
       "rol": "Desarrollador",
-      "tarjetas": 5,
+      "tarjetas": 7,
       "matriz": {
         "DOR": [
           0,
@@ -1660,8 +1690,8 @@
         ],
         "LEAD-REV": [
           0,
-          0,
-          0,
+          1,
+          1,
           0,
           0,
           0,
@@ -1728,7 +1758,7 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-08-31T13:26",
-      "estado": "QA",
+      "estado": "SAND",
       "tramos": [
         {
           "etapa": "LEAD-REV",
@@ -1748,6 +1778,26 @@
         {
           "etapa": "QA",
           "inicio": "2026-12-21T16:43",
+          "fin": "2026-12-22T15:42"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-22T15:42",
+          "fin": "2026-12-27T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-835",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-11-18T18:06",
+      "estado": "QA",
+      "tramos": [
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-20T00:00",
           "fin": "2026-12-27T00:00"
         }
       ],
@@ -1758,7 +1808,7 @@
       "titulo": "n/d",
       "responsable": "Luis Fernando",
       "creada": "2026-11-24T18:45",
-      "estado": "LEAD-REV",
+      "estado": "QA",
       "tramos": [
         {
           "etapa": "QA",
@@ -1803,6 +1853,11 @@
         {
           "etapa": "LEAD-REV",
           "inicio": "2026-12-21T14:33",
+          "fin": "2026-12-22T16:23"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-22T16:23",
           "fin": "2026-12-27T00:00"
         }
       ],
@@ -1835,11 +1890,16 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-11-25T13:48",
-      "estado": "QA",
+      "estado": "MERGE",
       "tramos": [
         {
           "etapa": "QA",
           "inicio": "2026-12-20T00:00",
+          "fin": "2026-12-22T09:27"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-22T09:27",
           "fin": "2026-12-27T00:00"
         }
       ],
@@ -1850,7 +1910,7 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-12-01T19:05",
-      "estado": "DEV",
+      "estado": "RET",
       "tramos": [
         {
           "etapa": "LEAD-REV",
@@ -1860,10 +1920,23 @@
         {
           "etapa": "DEV",
           "inicio": "2026-12-21T09:06",
+          "fin": "2026-12-22T09:10"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-22T09:10",
           "fin": "2026-12-27T00:00"
         }
       ],
-      "retrabajos": []
+      "retrabajos": [
+        {
+          "fecha": "2026-12-22T09:10",
+          "desde": "DOR",
+          "categoria": "No hay comentarios para categorizar",
+          "comentario": "n/d",
+          "resumen": "n/d"
+        }
+      ]
     },
     {
       "clave": "CJJ-883",
@@ -1913,7 +1986,7 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-12-03T21:30",
-      "estado": "QA",
+      "estado": "MERGE",
       "tramos": [
         {
           "etapa": "QA",
@@ -1928,6 +2001,26 @@
         {
           "etapa": "QA",
           "inicio": "2026-12-21T13:22",
+          "fin": "2026-12-22T09:26"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-22T09:26",
+          "fin": "2026-12-22T09:41"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-22T09:41",
+          "fin": "2026-12-22T09:43"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-22T09:43",
+          "fin": "2026-12-22T09:44"
+        },
+        {
+          "etapa": "MERGE",
+          "inicio": "2026-12-22T09:44",
           "fin": "2026-12-27T00:00"
         }
       ],
@@ -1949,15 +2042,40 @@
       "retrabajos": []
     },
     {
-      "clave": "CJJ-906",
+      "clave": "CJJ-905",
       "titulo": "n/d",
       "responsable": "Adrián",
-      "creada": "2026-12-11T22:22",
-      "estado": "DOR",
+      "creada": "2026-12-11T22:13",
+      "estado": "DEV",
       "tramos": [
         {
           "etapa": "DOR",
           "inicio": "2026-12-20T00:00",
+          "fin": "2026-12-22T09:10"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-22T09:10",
+          "fin": "2026-12-27T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-906",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-12-11T22:22",
+      "estado": "DEV",
+      "tramos": [
+        {
+          "etapa": "DOR",
+          "inicio": "2026-12-20T00:00",
+          "fin": "2026-12-22T09:10"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-22T09:10",
           "fin": "2026-12-27T00:00"
         }
       ],
@@ -1968,11 +2086,16 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-12-11T22:33",
-      "estado": "DOR",
+      "estado": "DEV",
       "tramos": [
         {
           "etapa": "DOR",
           "inicio": "2026-12-20T00:00",
+          "fin": "2026-12-22T09:10"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-22T09:10",
           "fin": "2026-12-27T00:00"
         }
       ],
@@ -2011,7 +2134,7 @@
     {
       "clave": "CJJ-917",
       "titulo": "n/d",
-      "responsable": "Samuel",
+      "responsable": "Sin asignar",
       "creada": "2026-12-15T19:24",
       "estado": "DOR",
       "tramos": [
@@ -2026,13 +2149,48 @@
     {
       "clave": "CJJ-918",
       "titulo": "n/d",
-      "responsable": "Samuel",
+      "responsable": "Christian",
       "creada": "2026-12-16T13:43",
       "estado": "DOR",
       "tramos": [
         {
           "etapa": "DOR",
           "inicio": "2026-12-20T00:00",
+          "fin": "2026-12-27T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-922",
+      "titulo": "n/d",
+      "responsable": "Rafael",
+      "creada": "2026-12-17T11:28",
+      "estado": "SAND",
+      "tramos": [
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-20T00:00",
+          "fin": "2026-12-22T09:01"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-22T09:01",
+          "fin": "2026-12-22T09:23"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-22T09:23",
+          "fin": "2026-12-22T11:38"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-22T11:38",
+          "fin": "2026-12-22T15:42"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-22T15:42",
           "fin": "2026-12-27T00:00"
         }
       ],
@@ -2058,7 +2216,7 @@
       "titulo": "n/d",
       "responsable": "Luis Fernando",
       "creada": "2026-12-18T10:52",
-      "estado": "DEV",
+      "estado": "LEAD-REV",
       "tramos": [
         {
           "etapa": "DOR",
@@ -2068,6 +2226,16 @@
         {
           "etapa": "DEV",
           "inicio": "2026-12-21T13:53",
+          "fin": "2026-12-22T10:41"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-22T10:41",
+          "fin": "2026-12-22T11:01"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-22T11:01",
           "fin": "2026-12-27T00:00"
         }
       ],
@@ -2078,7 +2246,7 @@
       "titulo": "n/d",
       "responsable": "Luis Fernando",
       "creada": "2026-12-18T14:32",
-      "estado": "AI",
+      "estado": "QA",
       "tramos": [
         {
           "etapa": "DOR",
@@ -2093,17 +2261,50 @@
         {
           "etapa": "AI",
           "inicio": "2026-12-21T10:46",
+          "fin": "2026-12-22T09:23"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-22T09:23",
+          "fin": "2026-12-22T14:04"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-22T14:04",
+          "fin": "2026-12-22T16:38"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-22T16:38",
+          "fin": "2026-12-22T17:17"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-22T17:17",
+          "fin": "2026-12-22T17:32"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-22T17:32",
           "fin": "2026-12-27T00:00"
         }
       ],
-      "retrabajos": []
+      "retrabajos": [
+        {
+          "fecha": "2026-12-22T14:04",
+          "desde": "LEAD-REV",
+          "categoria": "No cubre todos los escenarios o escenarios borde",
+          "comentario": "38727",
+          "resumen": "La revisión encontró que, con varios ciudadanos en el expediente, la demanda deja de listarse si uno ya tiene acceso, y que las demandas antiguas aparecen sin la opción de dar permisos."
+        }
+      ]
     },
     {
       "clave": "CJJ-935",
       "titulo": "n/d",
       "responsable": "Samuel",
       "creada": "2026-12-18T14:45",
-      "estado": "DEV",
+      "estado": "LEAD-REV",
       "tramos": [
         {
           "etapa": "DOR",
@@ -2113,6 +2314,16 @@
         {
           "etapa": "DEV",
           "inicio": "2026-12-21T16:35",
+          "fin": "2026-12-22T14:08"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-22T14:08",
+          "fin": "2026-12-22T14:22"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-22T14:22",
           "fin": "2026-12-27T00:00"
         }
       ],
@@ -2123,7 +2334,7 @@
       "titulo": "n/d",
       "responsable": "Samuel",
       "creada": "2026-12-21T09:45",
-      "estado": "AI",
+      "estado": "SAND",
       "tramos": [
         {
           "etapa": "DOR",
@@ -2138,25 +2349,106 @@
         {
           "etapa": "AI",
           "inicio": "2026-12-21T11:50",
+          "fin": "2026-12-22T09:23"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-22T09:23",
+          "fin": "2026-12-22T09:53"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-22T09:53",
+          "fin": "2026-12-22T10:27"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-22T10:27",
+          "fin": "2026-12-22T10:46"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-22T10:46",
+          "fin": "2026-12-22T10:50"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-22T10:50",
+          "fin": "2026-12-22T15:42"
+        },
+        {
+          "etapa": "SAND",
+          "inicio": "2026-12-22T15:42",
           "fin": "2026-12-27T00:00"
         }
       ],
-      "retrabajos": []
+      "retrabajos": [
+        {
+          "fecha": "2026-12-22T09:53",
+          "desde": "LEAD-REV",
+          "categoria": "Malas prácticas de programación",
+          "comentario": "38719",
+          "resumen": "La funcionalidad cumple los criterios, pero la revisión pidió ajustes de calidad: estructura de las pruebas, tipado, documentación, dos casos de prueba más y limitar el cambio de formato a las promociones."
+        }
+      ]
     },
     {
       "clave": "CJJ-937",
       "titulo": "n/d",
-      "responsable": "Sin asignar",
+      "responsable": "Luis Fernando",
       "creada": "2026-12-21T18:23",
-      "estado": "DOR",
+      "estado": "QA",
       "tramos": [
         {
           "etapa": "DOR",
           "inicio": "2026-12-21T18:23",
+          "fin": "2026-12-22T10:41"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-22T10:41",
+          "fin": "2026-12-22T13:54"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-22T13:54",
+          "fin": "2026-12-22T14:08"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-22T14:08",
+          "fin": "2026-12-22T14:59"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-22T14:59",
+          "fin": "2026-12-22T15:53"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-22T15:53",
+          "fin": "2026-12-22T16:09"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-22T16:09",
+          "fin": "2026-12-22T17:12"
+        },
+        {
+          "etapa": "QA",
+          "inicio": "2026-12-22T17:12",
           "fin": "2026-12-27T00:00"
         }
       ],
-      "retrabajos": []
+      "retrabajos": [
+        {
+          "fecha": "2026-12-22T14:59",
+          "desde": "LEAD-REV",
+          "categoria": "Regresión detectada en otra funcionalidad",
+          "comentario": "38730",
+          "resumen": "La corrección hizo que las sentencias y oficios remitidos con vista dada solo por la segunda instancia dejaran de verse en el expediente de primera instancia; además, el listado consulta los anexos uno por uno."
+        }
+      ]
     }
   ]
 }
