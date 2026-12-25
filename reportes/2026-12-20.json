@@ -5,7 +5,7 @@
     "etiquetaPeriodo": "2026-12-20 → 2026-12-26",
     "periodoInicio": "2026-12-20",
     "periodoFin": "2026-12-26",
-    "generado": "2026-12-23T19:04",
+    "generado": "2026-12-24T19:04",
     "responsable": "Ingeniería — Lead de entrega",
     "fuente": "Jira (proyectos CJJ y CJJ-ExpedienteElectronico-2025) — consulta directa, clasificación por el agente",
     "version": "v1.4"
@@ -114,7 +114,11 @@
       },
       {
         "fecha": "2026-12-24",
-        "valores": {}
+        "valores": {
+          "AI": 2,
+          "LEAD-REV": 2,
+          "RET": 1
+        }
       },
       {
         "fecha": "2026-12-25",
@@ -126,7 +130,7 @@
       }
     ],
     "tablero": {
-      "fecha": "2026-12-23T19:04",
+      "fecha": "2026-12-24T19:04",
       "estados": [
         {
           "estado": "Listo para tomar",
@@ -146,7 +150,7 @@
         {
           "estado": "Revisión de lead",
           "etapa": "LEAD-REV",
-          "n": 79
+          "n": 80
         },
         {
           "estado": "Pruebas",
@@ -166,7 +170,7 @@
         {
           "estado": "Retrabajo",
           "etapa": "RET",
-          "n": 8
+          "n": 7
         }
       ]
     },
@@ -176,7 +180,7 @@
         "n": 98
       },
       "cierre": {
-        "fecha": "2026-12-23T19:04",
+        "fecha": "2026-12-24T19:04",
         "n": 104
       }
     },
@@ -208,7 +212,7 @@
     "Malas prácticas de programación",
     "Fallan o faltan pruebas"
   ],
-  "etapaPorDefecto": "AI",
+  "etapaPorDefecto": "LEAD-REV",
   "etapas": [
     {
       "key": "DOR",
@@ -271,7 +275,7 @@
       "key": "LEAD-REV",
       "sub": "Revisión de lead",
       "counts": [
-        1,
+        2,
         1,
         1,
         0,
@@ -1133,7 +1137,7 @@
           0
         ],
         "LEAD-REV": [
-          1,
+          2,
           0,
           0,
           0,
@@ -1762,7 +1766,7 @@
       "titulo": "n/d",
       "responsable": "Adrián",
       "creada": "2026-08-31T13:26",
-      "estado": "RET",
+      "estado": "LEAD-REV",
       "tramos": [
         {
           "etapa": "LEAD-REV",
@@ -1797,6 +1801,31 @@
         {
           "etapa": "RET",
           "inicio": "2026-12-23T17:34",
+          "fin": "2026-12-24T11:38"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-24T11:38",
+          "fin": "2026-12-24T11:58"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-24T11:58",
+          "fin": "2026-12-24T12:49"
+        },
+        {
+          "etapa": "RET",
+          "inicio": "2026-12-24T12:49",
+          "fin": "2026-12-24T14:21"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-24T14:21",
+          "fin": "2026-12-24T14:34"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-24T14:34",
           "fin": "2026-12-27T00:00"
         }
       ],
@@ -1807,6 +1836,13 @@
           "categoria": "Cambios solicitados por negocio después de entregar",
           "comentario": "38753",
           "resumen": "Los criterios de la tarjeta dejaban a interpretación el texto de una leyenda; se precisó la redacción y se pidieron mejoras, además de señalar un aviso en rojo al notificar audiencias con multifirma."
+        },
+        {
+          "fecha": "2026-12-24T12:49",
+          "desde": "LEAD-REV",
+          "categoria": "El funcionamiento es incorrecto",
+          "comentario": "38755",
+          "resumen": "La revisión encontró que, al enviarse por correo, la notificación no electrónica queda registrada como electrónica, y así aparece en el código QR, en el reporte y en la ventana de detalle."
         }
       ]
     },
