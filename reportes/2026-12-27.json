@@ -5,7 +5,7 @@
     "etiquetaPeriodo": "2026-12-27 → 2027-01-02",
     "periodoInicio": "2026-12-27",
     "periodoFin": "2027-01-02",
-    "generado": "2026-12-29T19:04",
+    "generado": "2026-12-30T19:05",
     "responsable": "Ingeniería — Lead de entrega",
     "fuente": "Jira (proyectos CJJ y CJJ-ExpedienteElectronico-2025) — consulta directa, clasificación por el agente",
     "version": "v1.4"
@@ -103,7 +103,12 @@
       },
       {
         "fecha": "2026-12-30",
-        "valores": {}
+        "valores": {
+          "DOR": 2,
+          "DEV": 1,
+          "AI": 1,
+          "LEAD-REV": 19
+        }
       },
       {
         "fecha": "2026-12-31",
@@ -119,12 +124,12 @@
       }
     ],
     "tablero": {
-      "fecha": "2026-12-29T19:04",
+      "fecha": "2026-12-30T19:05",
       "estados": [
         {
           "estado": "Listo para tomar",
           "etapa": "DOR",
-          "n": 102
+          "n": 101
         },
         {
           "estado": "Desarrollo",
@@ -134,7 +139,7 @@
         {
           "estado": "Revisión asistida",
           "etapa": "AI",
-          "n": 68
+          "n": 69
         },
         {
           "estado": "Revisión de lead",
@@ -169,8 +174,8 @@
         "n": 104
       },
       "cierre": {
-        "fecha": "2026-12-29T19:04",
-        "n": 106
+        "fecha": "2026-12-30T19:05",
+        "n": 107
       }
     },
     "fusionadas": [
@@ -606,7 +611,7 @@
     {
       "nombre": "Rafael",
       "rol": "Tech lead",
-      "tarjetas": 0,
+      "tarjetas": 1,
       "matriz": {
         "DOR": [
           0,
@@ -718,7 +723,7 @@
     {
       "nombre": "Samuel",
       "rol": "Desarrollador",
-      "tarjetas": 0,
+      "tarjetas": 4,
       "matriz": {
         "DOR": [
           0,
@@ -830,7 +835,7 @@
     {
       "nombre": "Sebastián",
       "rol": "Desarrollador",
-      "tarjetas": 2,
+      "tarjetas": 10,
       "matriz": {
         "DOR": [
           0,
@@ -1054,7 +1059,7 @@
     {
       "nombre": "Adrián",
       "rol": "Desarrollador",
-      "tarjetas": 2,
+      "tarjetas": 8,
       "matriz": {
         "DOR": [
           0,
@@ -1614,7 +1619,7 @@
     {
       "nombre": "Luis Fernando",
       "rol": "Desarrollador",
-      "tarjetas": 5,
+      "tarjetas": 7,
       "matriz": {
         "DOR": [
           0,
@@ -1727,6 +1732,106 @@
   "colaboradoresNota": "Se contabiliza al responsable de la tarjeta en el momento del retrabajo. Una tarjeta con varios retornos aporta un caso por cada transición a Retrabajo.",
   "actividades": [
     {
+      "clave": "CJJ-44",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-01-22T09:07",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:55"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:55",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-101",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-02-19T14:32",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:57"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:57",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-176",
+      "titulo": "n/d",
+      "responsable": "Rafael",
+      "creada": "2026-04-02T18:46",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:52"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:52",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-247",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-04-14T16:41",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:06"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:06",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-250",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-04-24T16:45",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:35"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:35",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
       "clave": "CJJ-262",
       "titulo": "n/d",
       "responsable": "Luis Fernando",
@@ -1736,6 +1841,226 @@
         {
           "etapa": "DOR",
           "inicio": "2026-12-27T00:00",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-357",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-06-05T14:22",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:25"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:25",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-368",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-06-09T13:37",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:22"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:22",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-374",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-06-17T10:53",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:56"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:56",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-399",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-06-18T14:22",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:48"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:48",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-403",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-06-18T17:36",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:13"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:13",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-455",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-07-07T18:44",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:22"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:22",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-479",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-07-28T22:26",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:29"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:29",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-486",
+      "titulo": "n/d",
+      "responsable": "Samuel",
+      "creada": "2026-07-29T10:44",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:19"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:19",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-487",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-07-29T10:50",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:50"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:50",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-489",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-07-29T12:40",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:44"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:44",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-490",
+      "titulo": "n/d",
+      "responsable": "Adrián",
+      "creada": "2026-07-30T15:30",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:39"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:39",
           "fin": "2027-01-03T00:00"
         }
       ],
@@ -1756,6 +2081,26 @@
         {
           "etapa": "LEAD-REV",
           "inicio": "2026-12-29T14:37",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-495",
+      "titulo": "n/d",
+      "responsable": "Luis Fernando",
+      "creada": "2026-08-03T10:47",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T14:52"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T14:52",
           "fin": "2027-01-03T00:00"
         }
       ],
@@ -1814,13 +2159,43 @@
     {
       "clave": "CJJ-695",
       "titulo": "n/d",
-      "responsable": "Sin asignar",
+      "responsable": "Sebastián",
       "creada": "2026-09-09T14:59",
-      "estado": "DOR",
+      "estado": "AI",
       "tramos": [
         {
           "etapa": "DOR",
           "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T10:12"
+        },
+        {
+          "etapa": "DEV",
+          "inicio": "2026-12-30T10:12",
+          "fin": "2026-12-30T10:53"
+        },
+        {
+          "etapa": "AI",
+          "inicio": "2026-12-30T10:53",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-796",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-11-05T16:57",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T13:59"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T13:59",
           "fin": "2027-01-03T00:00"
         }
       ],
@@ -1841,6 +2216,26 @@
         {
           "etapa": "LEAD-REV",
           "inicio": "2026-12-29T13:46",
+          "fin": "2027-01-03T00:00"
+        }
+      ],
+      "retrabajos": []
+    },
+    {
+      "clave": "CJJ-837",
+      "titulo": "n/d",
+      "responsable": "Sebastián",
+      "creada": "2026-11-19T12:53",
+      "estado": "LEAD-REV",
+      "tramos": [
+        {
+          "etapa": "PROD",
+          "inicio": "2026-12-27T00:00",
+          "fin": "2026-12-30T13:57"
+        },
+        {
+          "etapa": "LEAD-REV",
+          "inicio": "2026-12-30T13:57",
           "fin": "2027-01-03T00:00"
         }
       ],
@@ -2112,7 +2507,7 @@
     {
       "clave": "CJJ-946",
       "titulo": "n/d",
-      "responsable": "Sin asignar",
+      "responsable": "Adrián",
       "creada": "2026-12-29T15:03",
       "estado": "DOR",
       "tramos": [
